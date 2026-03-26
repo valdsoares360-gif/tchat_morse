@@ -1,0 +1,21 @@
+[project]
+name = "tchat"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "valdsoares360-gif",email = "vald.soares360@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "uvicorn (>=0.42.0,<0.43.0)",
+    "fastapi (>=0.135.2,<0.136.0)",
+    "websockets (>=16.0,<17.0)"
+]
+
+[tool.poetry]
+packages = [{include = "tchat", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
